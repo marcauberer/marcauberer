@@ -7,9 +7,9 @@
 ### 🚀 Latest releases for projects I've contributed to
 
 
-- [llvm/llvm-project](https://github.com/llvm/llvm-project) ([llvmorg-23.1.8](https://github.com/llvm/llvm-project/releases/tag/llvmorg-23.1.8), today) - The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.
-- [spicelang/spice-rack](https://github.com/spicelang/spice-rack) ([v0.3.5](https://github.com/spicelang/spice-rack/releases/tag/v0.3.5), today) - Package registry for the Spice programming language
-- [spicelang/spice](https://github.com/spicelang/spice) ([0.30.3](https://github.com/spicelang/spice/releases/tag/0.30.3), 2 days ago) - Compiler and standard library for the Spice programming language.
+- [spicelang/spice](https://github.com/spicelang/spice) ([0.31.0](https://github.com/spicelang/spice/releases/tag/0.31.0), today) - Compiler and standard library for the Spice programming language.
+- [llvm/llvm-project](https://github.com/llvm/llvm-project) ([llvmorg-23.1.8](https://github.com/llvm/llvm-project/releases/tag/llvmorg-23.1.8), 1 day ago) - The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.
+- [spicelang/spice-rack](https://github.com/spicelang/spice-rack) ([v0.3.5](https://github.com/spicelang/spice-rack/releases/tag/v0.3.5), 1 day ago) - Package registry for the Spice programming language
 - [compose-generator/ccom](https://github.com/compose-generator/ccom) ([1.7.0](https://github.com/compose-generator/ccom/releases/tag/1.7.0), 1 week ago) - ⚙️ Compiler for the CCom (Conditional Comments) language
 - [spicelang/spice-shaker](https://github.com/spicelang/spice-shaker) ([0.3.0](https://github.com/spicelang/spice-shaker/releases/tag/0.3.0), 3 weeks ago) - Package manager for the Spice Programming Language
 

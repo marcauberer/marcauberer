@@ -7,11 +7,11 @@
 ### 🚀 Latest releases for projects I've contributed to
 
 
-- [spicelang/spice](https://github.com/spicelang/spice) ([0.31.3](https://github.com/spicelang/spice/releases/tag/0.31.3), 3 days ago) - Compiler and standard library for the Spice programming language.
-- [pygments/pygments](https://github.com/pygments/pygments) ([2.21.1](https://github.com/pygments/pygments/releases/tag/2.21.1), 3 days ago) - Pygments is a generic syntax highlighter written in Python
-- [spicelang/spice-shaker](https://github.com/spicelang/spice-shaker) ([0.4.0](https://github.com/spicelang/spice-shaker/releases/tag/0.4.0), 1 week ago) - Package manager for the Spice Programming Language
+- [spicelang/intellij-spice](https://github.com/spicelang/intellij-spice) ([1.0.16](https://github.com/spicelang/intellij-spice/releases/tag/1.0.16), 1 day ago) - IntelliJ language extension for Spice
+- [spicelang/spice](https://github.com/spicelang/spice) ([0.31.4](https://github.com/spicelang/spice/releases/tag/0.31.4), 1 day ago) - Compiler and standard library for the Spice programming language.
+- [spicelang/spice-shaker](https://github.com/spicelang/spice-shaker) ([0.4.1](https://github.com/spicelang/spice-shaker/releases/tag/0.4.1), 1 day ago) - Package manager for the Spice Programming Language
+- [pygments/pygments](https://github.com/pygments/pygments) ([2.21.1](https://github.com/pygments/pygments/releases/tag/2.21.1), 4 days ago) - Pygments is a generic syntax highlighter written in Python
 - [spicelang/spice-rack](https://github.com/spicelang/spice-rack) ([v0.3.6](https://github.com/spicelang/spice-rack/releases/tag/v0.3.6), 1 week ago) - Package registry for the Spice programming language
-- [spicelang/spice-setup-action](https://github.com/spicelang/spice-setup-action) ([v1.2.1](https://github.com/spicelang/spice-setup-action/releases/tag/v1.2.1), 1 week ago) - GitHub Action to setup Spice 
 
 ### 👨‍💻 Repositories I created recently
 - [marcauberer/compiler-design-series-init](https://github.com/marcauberer/compiler-design-series-init) - Example project template for the compiler design article series

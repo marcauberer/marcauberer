@@ -7,9 +7,9 @@
 ### 🚀 Latest releases for projects I've contributed to
 
 
-- [spicelang/spice](https://github.com/spicelang/spice) ([0.32.0](https://github.com/spicelang/spice/releases/tag/0.32.0), 1 day ago) - Compiler and standard library for the Spice programming language.
-- [spicelang/intellij-spice](https://github.com/spicelang/intellij-spice) ([1.0.16](https://github.com/spicelang/intellij-spice/releases/tag/1.0.16), 5 days ago) - IntelliJ language extension for Spice
-- [spicelang/spice-shaker](https://github.com/spicelang/spice-shaker) ([0.4.1](https://github.com/spicelang/spice-shaker/releases/tag/0.4.1), 5 days ago) - Package manager for the Spice Programming Language
+- [spicelang/spice](https://github.com/spicelang/spice) ([0.32.0](https://github.com/spicelang/spice/releases/tag/0.32.0), 2 days ago) - Compiler and standard library for the Spice programming language.
+- [spicelang/intellij-spice](https://github.com/spicelang/intellij-spice) ([1.0.16](https://github.com/spicelang/intellij-spice/releases/tag/1.0.16), 6 days ago) - IntelliJ language extension for Spice
+- [spicelang/spice-shaker](https://github.com/spicelang/spice-shaker) ([0.4.1](https://github.com/spicelang/spice-shaker/releases/tag/0.4.1), 6 days ago) - Package manager for the Spice Programming Language
 - [pygments/pygments](https://github.com/pygments/pygments) ([2.21.1](https://github.com/pygments/pygments/releases/tag/2.21.1), 1 week ago) - Pygments is a generic syntax highlighter written in Python
 - [spicelang/spice-rack](https://github.com/spicelang/spice-rack) ([v0.3.6](https://github.com/spicelang/spice-rack/releases/tag/v0.3.6), 2 weeks ago) - Package registry for the Spice programming language
 
